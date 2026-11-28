@@ -26,7 +26,7 @@ public class Chat {
 
 		this.chatId = chatId;
 		this.type = type;
-		this.name = ("GROUP".equalsIgnoreCase(type) ? name : null);
+		this.name = name;
 		this.participantIds = participantIds;
 		this.lastMessage = lastMessage;
 		this.createdAt = createdAt;

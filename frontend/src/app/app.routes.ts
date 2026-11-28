@@ -1,3 +1,8 @@
 import { Routes } from '@angular/router';
+import { App } from './app';
+import { ChatList } from './components/chat-list/chat-list';
 
-export const routes: Routes = [];
+export const routes: Routes = [
+    {path: "inicio", component: App},
+    {path: "chat-list", component: ChatList}
+];

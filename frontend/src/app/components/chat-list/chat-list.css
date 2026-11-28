@@ -1,0 +1,30 @@
+*, ::after, ::before{
+    margin: 0;
+    box-sizing: border-box;
+}
+.sidebar{
+    background-color: #0F172A;
+    text-align: center;
+    align-items: center;
+    width: 65px;
+}
+.sidebar-list{
+    list-style: none;
+    padding: 0;
+    min-height: 653px;
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+.sidebar-element{
+    padding: .8rem .7rem;
+    border-radius: 5px;
+    display: grid;
+    align-items: center;
+    grid-template-columns: 40px 1fr;
+    color: white;
+    margin: .4rem;
+}
+.sidebar-element:hover{
+    background-color: #242a37;
+}

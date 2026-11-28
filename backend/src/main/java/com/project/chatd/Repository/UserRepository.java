@@ -13,5 +13,6 @@ public interface UserRepository extends MongoRepository<User, String>{
 	List<User> findByEmail(String email);
 	List<User> findByUserName(String userName);
 	List<User> findByUserNameContainingIgnoreCase(String userName);
+	boolean existsByEmail(String email);
 	
 }
